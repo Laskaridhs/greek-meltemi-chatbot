@@ -29,4 +29,4 @@ python meltemi_chatbot.py
 
 #Author
 **Rolandos Laskaridis**  
-MSc Student in Artificial Intelligence (EUC) | BA in Philology & Linguistics (AUh)
+MSc Student in Artificial Intelligence (EUC) | BA in Philology & Linguistics (AUTh)
